@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jadoo – Travel Landing Page</title>
+
+ 
+  <script src="https://cdn.tailwindcss.com"></script>
+
+ 
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body { font-family: 'Poppins', sans-serif; }
+    .footer {
+    margin-top: 80px;
+    padding: 60px 80px 20px 80px;
+    background-color: white;
+    font-family: Arial, sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-about {
+    width: 250px;
+}
+
+.footer-about h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.footer-about p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-links h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #666;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: black;
+}
+
+.footer-social {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.social-icons img {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
+
+.app-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.app-buttons img {
+    width: 120px;
+    cursor: pointer;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    color: #666;
+    font-size: 14px;
+}
+
+
+
+html, body {
+   
+
+  overflow-x: hidden !important;
+}
+
+.page-wrapper {
+  max-width: 1440px;       
+  margin: 0 auto;          
+  overflow-x: hidden;
+}
+
+
+header,
+section,
+footer {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+@media (min-width: 1600px) {
+  body {
+    display: flex;
+    justify-content: center;
+  }
+
+  .page-wrapper {
+    width: 100%;
+  }
+}
+
+
+  </style>
+</head>
+<body class="bg-white text-[#181E4B]">
+    <div class="page-wrapper">
+
+
+
+<header class="flex justify-between items-center px-6 md:px-20 py-6">
+  <h1 class="text-2xl font-bold">Jadoo</h1>
+  <nav class="hidden md:flex items-center gap-8">
+    <a href="#">Destinations</a>
+    <a href="#">Hotels</a>
+    <a href="#">Flights</a>
+    <a href="#">Bookings</a>
+    <a href="#">Login</a>
+    <button class="border border-black px-5 py-2 rounded-lg">Sign up</button>
+  </nav>
+</header>
+
+<section class="flex flex-col md:flex-row items-center px-6 md:px-20 py-16">
+  <div class="md:w-1/2">
+    <p class="text-[#DF6951] font-semibold text-sm">
+      BEST DESTINATIONS AROUND THE WORLD
+    </p>
+    <h1 class="text-4xl md:text-6xl font-bold leading-tight mt-6">
+      Travel, enjoy<br>
+      and live a new<br>
+      and full life
+    </h1>
+    <p class="text-[#5E6282] mt-6 max-w-md">
+      Built Wicket longer admire do barton vanity itself do in it.
+      Preferred to sportsmen it engrossed listening.
+    </p>
+    <div class="flex items-center gap-6 mt-8">
+      <button class="bg-[#F1A501] text-white px-6 py-3 rounded-xl shadow-lg">
+        Find out more
+      </button>
+      <button class="flex items-center gap-2 text-[#686D77] font-medium">
+        ▶ Play Demo
+      </button>
+    </div>
+  </div>
+
+  <div class="md:w-1/2 mt-12 md:mt-0 flex justify-center">
+    <img src="c8dfa6312c2d8ae9f9373b8ebeb680371e67d3a1.png" alt="Traveler" class="max-w-md" style="max-height: 500px; max-width: 100%;max-block-size: 100%; ">
+  </div>
+</section>
+
+<section class="text-center px-6 md:px-20 py-24">
+  <p class="text-[#5E6282] text-sm">CATEGORY</p>
+  <h2 class="text-3xl font-bold mt-2">We Offer Best Services</h2>
+
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mt-16">
+    <div class="p-8 rounded-2xl shadow-md">
+        <img src="Group 48 (1).png" alt="" class="mx-auto">
+      <h4 class="font-semibold mb-2">Calculated Weather</h4>
+      <p class="text-[#5E6282] text-sm">
+        Built Wicket longer<br> admire do barton <br>vanity itself do in it.
+      </p>
+    </div>
+
+    <div class="p-8 rounded-2xl shadow-xl">
+        <img src="Group 51 (1).png" alt="" class="mx-auto">
+      <h4 class="font-semibold mb-2">Best Flights</h4>
+      <p class="text-[#5E6282] text-sm">
+        Engrossed listening.<br> Park gate sell they <br>west hard for the.
+      </p>
+    </div>
+
+    <div class="p-8 rounded-2xl shadow-md">
+        <img src="Group 50 (1).png" alt="" class="mx-auto">
+      <h4 class="font-semibold mb-2">Local Events</h4>
+      <p class="text-[#5E6282] text-sm">
+        Barton vanity itself do<br> in it. Preferred to men it<br> engrossed.
+      </p>
+    </div>
+
+    <div class="p-8 rounded-2xl shadow-md">
+        <img src="Group 49 (1).png" alt="" class="mx-auto">
+      <h4 class="font-semibold mb-2">Customization</h4>
+      <p class="text-[#5E6282] text-sm">
+        We deliver outsourced<br> aviation services for<br> military customers.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<section class="px-6 md:px-20 py-24 text-center">
+  <p class="text-[#5E6282] text-sm">Top Selling</p>
+  <h2 class="text-3xl font-bold">Top Destinations</h2>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-10 mt-16">
+    <div class="rounded-3xl shadow-lg overflow-hidden">
+        <img src="32e1459ae49e57046b9c9bf320fe245919168bb0 (1).png" alt="" style="height: max-content; width: 100%; object-fit: cover;">
+      <div class="p-6">
+        <div class="flex justify-between font-semibold">
+          <span>Rome, Italy</span>
+          <span>$5.42k</span>
+        </div>
+        <p class="text-[#5E6282] mt-2">10 Days Trip</p>
+      </div>
+    </div>
+
+    <div class="rounded-3xl shadow-lg overflow-hidden">
+      <img src="599d5437ff6f71a7522170940c3ac66332ac8d2f.jpg" style="height: max-content; width: 100%; object-fit: cover;"  >
+      <div class="p-6">
+        <div class="flex justify-between font-semibold">
+          <span>London, UK</span>
+          <span>$4.2k</span>
+        </div>
+        <p class="text-[#5E6282] mt-2">12 Days Trip</p>
+      </div>
+    </div>
+
+    <div class="rounded-3xl shadow-lg overflow-hidden">
+      <img src="1119f8e879b2e4cb46bd33155639a62530f9a579.png" style="height: max-content; width: 100%; object-fit: cover;"  >
+      <div class="p-6">
+        <div class="flex justify-between font-semibold">
+          <span>Full Europe</span>
+          <span>$15k</span>
+        </div>
+        <p class="text-[#5E6282] mt-2">28 Days Trip</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="flex flex-col md:flex-row justify-between px-6 md:px-20 py-24 gap-16">
+  <div>
+    <p class="text-[#5E6282] text-sm">Easy and Fast</p>
+    <h2 class="text-3xl font-bold mt-2">
+      Book Your Next Trip<br>In 3 Easy Steps
+    </h2>
+
+    <ul class="mt-10 space-y-6 text-[#5E6282]">
+      <li><strong class="text-black">Choose Destination</strong><br>Lorem ipsum dolor sit amet.</li>
+      <li><strong class="text-black">Make Payment</strong><br>Lorem ipsum dolor sit amet.</li>
+      <li><strong class="text-black">Reach Airport</strong><br>Lorem ipsum dolor sit amet.</li>
+    </ul>
+  </div>
+
+  <div class="shadow-xl rounded-3xl p-6 w-full md:w-[350px]">
+    <img src="bdc4e9e798bb7e15ae87fe31c13c5b3cc6d31461.jpg" class="rounded-xl mb-4">
+    <h4 class="font-semibold">Trip To Greece</h4>
+    <p class="text-[#5E6282] text-sm">14–29 June | by Robbin</p>
+    <p class="mt-4 text-sm text-[#5E6282]">24 people going</p>
+  </div>
+</section>
+<section>
+    <div class="flex justify-center"><img src="logos (1).png" alt=""></div>
+</section>
+
+
+<section class="flex flex-col md:flex-row justify-between px-6 md:px-20 py-24 gap-16">
+  <div>
+    <p class="text-[#5E6282] text-sm">TESTIMONIALS</p>
+    <h2 class="text-3xl font-bold mt-2">
+      What People Say<br>About Us.
+    </h2>
+  </div>
+
+  <div class="shadow-xl p-8 rounded-2xl max-w-md">
+    <p class="text-[#5E6282]">
+      “On the Windows talking painted pasture yet its express parties use.”
+    </p>
+    <p class="mt-4 font-semibold">Mike Taylor</p>
+    <p class="text-sm text-[#5E6282]">Lahore, Pakistan</p>
+  </div>
+</section>
+
+
+<section class="bg-[#F9F7FE] px-6 md:px-20 py-20 text-center rounded-t-[80px]">
+  <h3 class="text-xl md:text-2xl font-semibold max-w-2xl mx-auto">
+    Subscribe to get information, latest news and other interesting offers about Jadoo
+  </h3>
+
+  <div class="flex flex-col md:flex-row justify-center gap-4 mt-8">
+    <input type="email" placeholder="Your email"
+      class="px-5 py-4 rounded-xl w-full md:w-80 outline-none">
+    <button class="bg-[#FF946D] text-white px-8 py-4 rounded-xl">
+      Subscribe
+    </button>
+  </div>
+</section>
+
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-about">
+            <h2>Jadoo.</h2>
+            <p>Book your trip in minute, get full control for much longer.</p>
+        </div>
+
+       
+        <div class="footer-links">
+            <h3>Company</h3>
+            <a href="#">About</a>
+            <a href="#">Careers</a>
+            <a href="#">Mobile</a>
+        </div>
+
+      
+        <div class="footer-links">
+            <h3>Contact</h3>
+            <a href="#">Help/FAQ</a>
+            <a href="#">Press</a>
+            <a href="#">Affiliates</a>
+        </div>
+
+        <div class="footer-links">
+            <h3>More</h3>
+            <a href="#">Airline Fees</a>
+            <a href="#">Airline</a>
+            <a href="#">Low Fare Tips</a>
+        </div>
+
+            <div class="app-buttons">
+                <img src="Outbound (1).png" alt="">
+        
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+</html>
+
+
+</body>
+</div>
+
+</html>
